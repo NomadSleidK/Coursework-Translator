@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="Lab2.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <CursorPos X="37" Y="18"/>
+        <UsageCount Value="54"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="unit1.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="Form1"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="Unit1"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="128"/>
+        <CursorPos X="38" Y="144"/>
+        <UsageCount Value="54"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="lextype.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="LexType"/>
+        <EditorIndex Value="3"/>
+        <CursorPos X="37" Y="31"/>
+        <UsageCount Value="54"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="lexelem.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="LexElem"/>
+        <EditorIndex Value="4"/>
+        <TopLine Value="9"/>
+        <CursorPos X="116" Y="13"/>
+        <UsageCount Value="54"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="lexauto.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="LexAuto"/>
+        <EditorIndex Value="5"/>
+        <TopLine Value="190"/>
+        <CursorPos X="42" Y="212"/>
+        <UsageCount Value="54"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="test.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="10"/>
+        <CursorPos X="63"/>
+        <UsageCount Value="54"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+      <Unit>
+        <Filename Value="unit1.lfm"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="2"/>
+        <TopLine Value="125"/>
+        <CursorPos X="33" Y="133"/>
+        <UsageCount Value="54"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="LFM"/>
+      </Unit>
+      <Unit>
+        <Filename Value="syntanalyzer.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="SyntAnalyzer"/>
+        <EditorIndex Value="6"/>
+        <TopLine Value="415"/>
+        <CursorPos X="22" Y="420"/>
+        <UsageCount Value="52"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="test2.txt"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="11"/>
+        <CursorPos X="56" Y="2"/>
+        <UsageCount Value="46"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Text"/>
+      </Unit>
+      <Unit>
+        <Filename Value="trdopt.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="TrdOpt"/>
+        <EditorIndex Value="7"/>
+        <TopLine Value="250"/>
+        <CursorPos X="32" Y="263"/>
+        <UsageCount Value="45"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="trdmake.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="TrdMake"/>
+        <EditorIndex Value="8"/>
+        <TopLine Value="191"/>
+        <CursorPos X="5" Y="213"/>
+        <UsageCount Value="45"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="triads.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="Triads"/>
+        <EditorIndex Value="9"/>
+        <TopLine Value="145"/>
+        <CursorPos X="3" Y="143"/>
+        <UsageCount Value="45"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\lcl\forms.pp"/>
+        <UnitName Value="Forms"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="3" Y="831"/>
+        <UsageCount Value="8"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="29">
+      <Position>
+        <Filename Value="triads.pas"/>
+        <Caret Line="293" Column="64" TopLine="289"/>
+      </Position>
+      <Position>
+        <Filename Value="triads.pas"/>
+        <Caret Line="314" Column="5" TopLine="292"/>
+      </Position>
+      <Position>
+        <Filename Value="unit1.pas"/>
+        <Caret Line="34" Column="15" TopLine="24"/>
+      </Position>
+      <Position>
+        <Filename Value="unit1.pas"/>
+        <Caret Line="9" Column="22"/>
+      </Position>
+      <Position>
+        <Filename Value="unit1.pas"/>
+        <Caret Line="30" Column="29" TopLine="24"/>
+      </Position>
+      <Position>
+        <Filename Value="unit1.pas"/>
+        <Caret Line="271" Column="5" TopLine="249"/>
+      </Position>
+      <Position>
+        <Filename Value="unit1.pas"/>
+        <Caret Line="75" Column="14" TopLine="64"/>
+      </Position>
+      <Position>
+        <Filename Value="unit1.pas"/>
+        <Caret Line="73" Column="52" TopLine="64"/>
+      </Position>
+      <Position>
+        <Filename Value="triads.pas"/>
+        <Caret Line="314" Column="5" TopLine="292"/>
+      </Position>
+      <Position>
+        <Filename Value="trdopt.pas"/>
+        <Caret Line="143" Column="49" TopLine="138"/>
+      </Position>
+      <Position>
+        <Filename Value="trdmake.pas"/>
+        <Caret Line="167" Column="60" TopLine="159"/>
+      </Position>
+      <Position>
+        <Filename Value="trdmake.pas"/>
+        <Caret Line="210" Column="5" TopLine="188"/>
+      </Position>
+      <Position>
+        <Filename Value="unit1.pas"/>
+        <Caret Line="75" Column="5" TopLine="63"/>
+      </Position>
+      <Position>
+        <Filename Value="unit1.pas"/>
+        <Caret Line="77" TopLine="63"/>
+      </Position>
+      <Position>
+        <Filename Value="unit1.lfm"/>
+        <Caret Line="5" Column="24"/>
+      </Position>
+      <Position>
+        <Filename Value="unit1.pas"/>
+        <Caret Line="76" Column="24" TopLine="73"/>
+      </Position>
+      <Position>
+        <Filename Value="trdopt.pas"/>
+        <Caret Line="106" Column="43" TopLine="99"/>
+      </Position>
+      <Position>
+        <Filename Value="trdopt.pas"/>
+        <Caret Line="173" Column="5" TopLine="151"/>
+      </Position>
+      <Position>
+        <Filename Value="unit1.pas"/>
+        <Caret Line="244" Column="31" TopLine="236"/>
+      </Position>
+      <Position>
+        <Filename Value="trdopt.pas"/>
+        <Caret Line="155" Column="47" TopLine="152"/>
+      </Position>
+      <Position>
+        <Filename Value="trdmake.pas"/>
+        <Caret Line="195" Column="48" TopLine="188"/>
+      </Position>
+      <Position>
+        <Filename Value="trdopt.pas"/>
+        <Caret Line="224" Column="46" TopLine="219"/>
+      </Position>
+      <Position>
+        <Filename Value="trdmake.pas"/>
+        <Caret Line="200" Column="50" TopLine="192"/>
+      </Position>
+      <Position>
+        <Filename Value="trdopt.pas"/>
+        <Caret Line="222" Column="62" TopLine="214"/>
+      </Position>
+      <Position>
+        <Filename Value="test2.txt"/>
+        <Caret Line="7" Column="24"/>
+      </Position>
+      <Position>
+        <Filename Value="test.txt"/>
+        <Caret Line="2" Column="48"/>
+      </Position>
+      <Position>
+        <Filename Value="unit1.lfm"/>
+        <Caret Line="145" Column="32" TopLine="137"/>
+      </Position>
+      <Position>
+        <Filename Value="unit1.pas"/>
+        <Caret Line="233" Column="33" TopLine="228"/>
+      </Position>
+      <Position>
+        <Filename Value="unit1.pas"/>
+        <Caret Line="232" Column="9" TopLine="231"/>
+      </Position>
+      <Position>
+        <Filename Value="trdopt.pas"/>
+        <Caret Line="239" Column="46" TopLine="230"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

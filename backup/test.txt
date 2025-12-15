@@ -1,0 +1,5 @@
+if X > V then if {Коментарий} a > X then a := X else b := V;
+if X < V then if X < V then if X < V then x := V else x := X;
+if j > V then if j > V then if j > V then b := V else {Коментарий} b := j;
+if j < V {Коментарий} then j := V else if j < a then j := a else if j > a then j := e else j := f;
+

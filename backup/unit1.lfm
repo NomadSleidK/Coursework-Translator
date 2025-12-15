@@ -1,0 +1,163 @@
+object Form1: TForm1
+  Left = 529
+  Height = 1050
+  Top = 145
+  Width = 1400
+  Caption = 'Лексический и синтаксический анализатор - Вариант 7'
+  ClientHeight = 1050
+  ClientWidth = 1400
+  Color = clBtnFace
+  DesignTimePPI = 168
+  Font.Color = clWindowText
+  Font.Height = -21
+  Font.Name = 'Segoe UI'
+  Position = poScreenCenter
+  LCLVersion = '4.2.0.0'
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  object Label1: TLabel
+    Left = 28
+    Height = 30
+    Top = 28
+    Width = 112
+    Caption = 'Имя файла:'
+  end
+  object EditFileName: TEdit
+    Left = 150
+    Height = 38
+    Top = 23
+    Width = 350
+    TabOrder = 0
+    Text = 'test.txt'
+  end
+  object ButtonLoad: TButton
+    Left = 511
+    Height = 44
+    Top = 21
+    Width = 131
+    Caption = 'Загрузить'
+    TabOrder = 1
+    OnClick = ButtonLoadClick
+  end
+  object ButtonAnalyze: TButton
+    Left = 653
+    Height = 44
+    Top = 21
+    Width = 131
+    Caption = 'Анализировать'
+    TabOrder = 2
+    OnClick = ButtonAnalyzeClick
+  end
+  object PageControl1: TPageControl
+    Left = 28
+    Height = 934
+    Top = 88
+    Width = 1344
+    ActivePage = TabSheet1
+    TabIndex = 0
+    TabOrder = 3
+    object TabSheet1: TTabSheet
+      Caption = 'Исходный код'
+      ClientHeight = 891
+      ClientWidth = 1336
+      object MemoSource: TMemo
+        Left = 0
+        Height = 891
+        Top = 0
+        Width = 1336
+        Align = alClient
+        ScrollBars = ssBoth
+        TabOrder = 0
+      end
+    end
+    object TabSheet2: TTabSheet
+      Caption = 'Лексемы'
+      ClientHeight = 891
+      ClientWidth = 1336
+      ImageIndex = 1
+      object StringGridLexemes: TStringGrid
+        Left = 0
+        Height = 891
+        Top = 0
+        Width = 1336
+        Align = alClient
+        ColCount = 4
+        FixedCols = 0
+        Options = [goFixedVertLine, goFixedHorzLine, goVertLine, goHorzLine, goRangeSelect, goColSizing]
+        TabOrder = 0
+        ColWidths = (
+          88
+          350
+          350
+          175
+        )
+      end
+    end
+    object TabSheet3: TTabSheet
+      Caption = 'Синтаксическое дерево'
+      ClientHeight = 891
+      ClientWidth = 1336
+      ImageIndex = 2
+      object TreeViewSyntax: TTreeView
+        Left = 0
+        Height = 891
+        Top = 0
+        Width = 1336
+        Align = alClient
+        Indent = 33
+        TabOrder = 0
+      end
+    end
+    object TabSheet4: TTabSheet
+      Caption = 'Триады'
+      ClientHeight = 891
+      ClientWidth = 1336
+      ImageIndex = 3
+      object Label2: TLabel
+        Left = 14
+        Height = 30
+        Top = 14
+        Width = 178
+        Caption = 'Исходные триады:'
+      end
+      object Label3: TLabel
+        Left = 462
+        Height = 30
+        Top = 14
+        Width = 145
+        Caption = 'После свертки:'
+      end
+      object Label4: TLabel
+        Left = 910
+        Height = 30
+        Top = 14
+        Width = 340
+        Caption = 'После удаления лишних операций:'
+      end
+      object MemoTriadsOriginal: TMemo
+        Left = 14
+        Height = 805
+        Top = 51
+        Width = 420
+        ScrollBars = ssBoth
+        TabOrder = 0
+      end
+      object MemoTriadsAfterConst: TMemo
+        Left = 462
+        Height = 805
+        Top = 51
+        Width = 420
+        ScrollBars = ssBoth
+        TabOrder = 1
+      end
+      object MemoTriadsAfterSame: TMemo
+        Left = 910
+        Height = 805
+        Top = 51
+        Width = 406
+        ScrollBars = ssBoth
+        TabOrder = 2
+      end
+    end
+  end
+end

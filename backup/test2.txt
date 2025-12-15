@@ -1,0 +1,13 @@
+if {rfefe} a < D then C := D;
+if X > V then if {rfrfr} a = b then C := D else e := f;
+a := b;
+if V < X then x := a else y := b;
+
+if I < V then a := I;
+if I < V then a := I;
+if X< V then a := I;
+if X < V then a := I;
+if I < I then a := I;
+if I < I then a := I;
+if I < V then b := V;
+
